@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "D": {
   "h100": {
    "n": "H100",
@@ -12,15 +12,15 @@
      "N"
     ],
     [
-     "Hyperstack",
-     2.5,
-     "1x H100 PCIe",
-     "N"
-    ],
-    [
      "UpCloud",
      2.5,
      "1x H100 SXM",
+     "N"
+    ],
+    [
+     "Hyperstack",
+     2.7,
+     "1x H100 PCIe",
      "N"
     ],
     [
@@ -37,7 +37,7 @@
     ],
     [
      "Scaleway",
-     3.12,
+     3.13,
      "1x H100 PCIe",
      "N"
     ],
@@ -72,16 +72,16 @@
      "N"
     ],
     [
-     "Modal",
-     3.95,
-     "1x H100, serverless",
-     "M"
-    ],
-    [
      "Together AI",
      3.99,
      "1x H100 SXM",
      "N"
+    ],
+    [
+     "Modal",
+     4.29,
+     "1x H100, serverless",
+     "M"
     ],
     [
      "RunPod",
@@ -108,12 +108,6 @@
      "N"
     ],
     [
-     "CoreWeave",
-     6.16,
-     "8x H100 SXM",
-     "N"
-    ],
-    [
      "AWS",
      6.88,
      "p5.4xlarge, 1x H100",
@@ -124,6 +118,12 @@
      6.98,
      "NCads H100 v5, 1x H100 NVL",
      "H"
+    ],
+    [
+     "CoreWeave",
+     8.07,
+     "8x H100 SXM",
+     "N"
     ],
     [
      "Oracle Cloud",
@@ -174,15 +174,21 @@
      "N"
     ],
     [
-     "Modal",
-     4.54,
-     "H200, serverless",
-     "M"
+     "Jarvislabs",
+     4.59,
+     "1x H200 SXM",
+     "N"
     ],
     [
      "Vast.ai",
-     4.61,
+     4.83,
      "Marketplace median, US/CA hosts",
+     "M"
+    ],
+    [
+     "Modal",
+     4.99,
+     "H200, serverless",
      "M"
     ],
     [
@@ -198,9 +204,9 @@
      "N"
     ],
     [
-     "CoreWeave",
-     6.3,
-     "8x H200",
+     "Together AI",
+     5.99,
+     "1x H200 SXM",
      "N"
     ],
     [
@@ -208,6 +214,12 @@
      7.91,
      "p5en.48xlarge, 8x H200",
      "H"
+    ],
+    [
+     "CoreWeave",
+     8.14,
+     "8x H200",
+     "N"
     ],
     [
      "Oracle Cloud",
@@ -258,14 +270,14 @@
      "N"
     ],
     [
-     "Hyperstack",
-     6,
+     "UpCloud",
+     6.05,
      "8x B200 SXM",
      "N"
     ],
     [
-     "UpCloud",
-     6.05,
+     "Hyperstack",
+     7.0,
      "8x B200 SXM",
      "N"
     ],
@@ -342,15 +354,15 @@
      "N"
     ],
     [
-     "Hyperstack",
-     1.35,
-     "1x A100 80GB PCIe",
-     "N"
-    ],
-    [
      "Massed Compute",
      1.39,
      "1x A100 80GB SXM",
+     "N"
+    ],
+    [
+     "Hyperstack",
+     1.4,
+     "1x A100 80GB PCIe",
      "N"
     ],
     [
@@ -419,7 +431,7 @@
  "OTHER": [
   [
    "NVIDIA B300",
-   "$9.50",
+   "$9.79",
    "$5.47"
   ],
   [
@@ -429,13 +441,13 @@
   ],
   [
    "NVIDIA RTX PRO 6000 (96GB)",
-   "$2.30",
+   "$2.33",
    "$0.76"
   ],
   [
    "NVIDIA L40S (48GB)",
-   "$1.65",
-   "$0.80"
+   "$1.66",
+   "$0.97"
   ],
   [
    "NVIDIA RTX 5090 (32GB)",
@@ -444,7 +456,7 @@
   ],
   [
    "NVIDIA RTX 4090 (24GB)",
-   "$0.46",
+   "$0.48",
    "$0.26"
   ],
   [
@@ -454,7 +466,7 @@
   ],
   [
    "AMD Instinct MI325X",
-   "$3.15",
+   "$3.17",
    "$2.45"
   ]
  ]
