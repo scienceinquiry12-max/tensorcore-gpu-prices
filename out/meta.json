@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "title": "GPU Cloud Pricing (December 2026): H100, H200, B200 & A100 Price per Hour %sep% %sitename%",
  "description": "Daily-updated cloud GPU prices: H100 from $1.80/hr, H200 from $2.09/hr, B200 from $4.11/hr across 31 providers. Compare and estimate costs.",
  "medians": {
-  "h100": 3.95,
-  "h200": 5.14,
-  "b200": 8.1,
+  "h100": 4.14,
+  "h200": 5.35,
+  "b200": 8.5,
   "a100": 2.19
  },
- "bytes": 45434
+ "bytes": 45880
 }
