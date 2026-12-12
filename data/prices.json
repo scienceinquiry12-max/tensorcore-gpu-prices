@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "D": {
   "h100": {
    "n": "H100",
@@ -19,8 +19,8 @@
     ],
     [
      "Hyperstack",
-     2.7,
-     "1x H100 PCIe",
+     2.8,
+     "8x H100 PCIe, NVLink",
      "N"
     ],
     [
@@ -37,7 +37,7 @@
     ],
     [
      "Scaleway",
-     3.11,
+     3.1,
      "1x H100 PCIe",
      "N"
     ],
@@ -174,15 +174,21 @@
      "N"
     ],
     [
-     "Vast.ai",
-     4.83,
-     "Marketplace median, US/CA hosts",
-     "M"
-    ],
-    [
      "Modal",
      4.99,
      "H200, serverless",
+     "M"
+    ],
+    [
+     "Hyperstack",
+     5,
+     "8x H200 SXM",
+     "N"
+    ],
+    [
+     "Vast.ai",
+     5.05,
+     "Marketplace median, US/CA hosts",
      "M"
     ],
     [
@@ -225,12 +231,6 @@
      "Oracle Cloud",
      10,
      "BM.GPU.H200.8, 8x H200",
-     "H"
-    ],
-    [
-     "Google Cloud",
-     10.85,
-     "a3-ultragpu-8g, reservation only",
      "H"
     ],
     [
@@ -447,7 +447,7 @@
   ],
   [
    "NVIDIA RTX PRO 6000 (96GB)",
-   "$2.26",
+   "$2.27",
    "$0.75"
   ],
   [
@@ -457,7 +457,7 @@
   ],
   [
    "NVIDIA RTX 5090 (32GB)",
-   "$0.66",
+   "$0.67",
    "$0.29"
   ],
   [
@@ -467,12 +467,12 @@
   ],
   [
    "AMD Instinct MI300X (192GB)",
-   "$3.44",
+   "$2.99",
    "$2.59"
   ],
   [
    "AMD Instinct MI325X",
-   "$3.17",
+   "$3.16",
    "$2.45"
   ]
  ]
