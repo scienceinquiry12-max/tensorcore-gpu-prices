@@ -1,14 +1,26 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "D": {
   "h100": {
    "n": "H100",
    "full": "NVIDIA H100 80GB",
    "rows": [
     [
+     "Seeweb",
+     2.02,
+     "1x H100 SXM",
+     "N"
+    ],
+    [
      "HyperAI",
      2.4,
      "1x H100",
+     "N"
+    ],
+    [
+     "Civo",
+     2.49,
+     "1x H100 PCIe",
      "N"
     ],
     [
@@ -19,12 +31,6 @@
     ],
     [
      "UpCloud",
-     2.99,
-     "1x H100 SXM",
-     "N"
-    ],
-    [
-     "Civo",
      2.99,
      "1x H100 SXM",
      "N"
@@ -150,6 +156,12 @@
      "M"
     ],
     [
+     "Civo",
+     3.49,
+     "1x H200 SXM",
+     "N"
+    ],
+    [
      "Ori",
      3.5,
      "1x H200 SXM",
@@ -180,16 +192,16 @@
      "M"
     ],
     [
+     "Vast.ai",
+     4.99,
+     "Marketplace median, US/CA hosts",
+     "M"
+    ],
+    [
      "Hyperstack",
      5,
      "8x H200 SXM",
      "N"
-    ],
-    [
-     "Vast.ai",
-     5.05,
-     "Marketplace median, US/CA hosts",
-     "M"
     ],
     [
      "RunPod",
@@ -213,6 +225,12 @@
      "Together AI",
      5.99,
      "1x H200 SXM",
+     "N"
+    ],
+    [
+     "OVHcloud",
+     6.2,
+     "8x H200",
      "N"
     ],
     [
@@ -246,6 +264,12 @@
    "full": "NVIDIA B200 192GB",
    "rows": [
     [
+     "Civo",
+     3.69,
+     "8x B200",
+     "N"
+    ],
+    [
      "Beam",
      4.11,
      "1x B200 SXM",
@@ -272,7 +296,7 @@
     [
      "UpCloud",
      6.99,
-     "8x B200 SXM",
+     "1x B200",
      "N"
     ],
     [
@@ -360,15 +384,15 @@
      "N"
     ],
     [
-     "Massed Compute",
-     1.39,
-     "1x A100 80GB SXM",
-     "N"
-    ],
-    [
      "Hyperstack",
      1.4,
      "1x A100 80GB PCIe",
+     "N"
+    ],
+    [
+     "Massed Compute",
+     1.42,
+     "1x A100 80GB SXM",
      "N"
     ],
     [
@@ -437,7 +461,7 @@
  "OTHER": [
   [
    "NVIDIA B300",
-   "$9.80",
+   "$9.70",
    "$5.47"
   ],
   [
@@ -447,17 +471,17 @@
   ],
   [
    "NVIDIA RTX PRO 6000 (96GB)",
-   "$2.41",
-   "$0.75"
+   "$2.39",
+   "$0.74"
   ],
   [
    "NVIDIA L40S (48GB)",
-   "$1.68",
+   "$1.69",
    "$0.97"
   ],
   [
    "NVIDIA RTX 5090 (32GB)",
-   "$0.69",
+   "$0.68",
    "$0.29"
   ],
   [
@@ -467,7 +491,7 @@
   ],
   [
    "AMD Instinct MI300X (192GB)",
-   "$3.89",
+   "$3.88",
    "$2.59"
   ],
   [
